@@ -40,3 +40,17 @@ Prueba local:
 python3 -m http.server 8080
 # → http://localhost:8080
 ```
+## Reglas de copy (para no repetir errores pasados)
+
+1. **Toda afirmación debe coincidir con el modelo de negocio real**: qué se
+   hace, dónde viven los datos, para quién. Si el trabajo se hace sobre la
+   infraestructura del cliente, no decir que "se alojan los datos en la UE".
+2. **No afirmar estados personales** (disponibilidad, ubicación, clientes,
+   años de experiencia) sin confirmación explícita del titular.
+3. **Evitar promesas absolutas** ("sin errores", "100 %", "garantizado")
+   salvo que exista una garantía verificable detrás.
+4. **No inventar proyectos ni cifras.** Si falta contenido, la sección se
+   deja corta antes que rellenar con ficción.
+5. **Leer cada frase en voz alta.** Si no suena natural en español o pide
+   una pregunta sin sentido ("¿tienes un proceso que deja de hacerte perder
+   el tiempo?"), reescribirla.
